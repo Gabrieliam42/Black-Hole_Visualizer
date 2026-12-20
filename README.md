@@ -1,5 +1,7 @@
 # Black Hole Visualizer
 
+**[Live Interactive Demo](https://gabrieliam42.github.io/Black-Hole_Visualizer/)**
+
 Black Hole Visualizer is an interactive browser visualization of a spinning black hole and its accretion disc. For every pixel it traces a light ray backward through Kerr spacetime on the GPU, which produces the black hole shadow, the light rings, gravitationally lensed stars, and the disc's redshift and Doppler brightening.
 
 The whole application is one file, [index.html](index.html). It has no dependencies, no build step, and loads nothing from the network. A separate script, [physics_check.py](physics_check.py), tests the physics against known results.
